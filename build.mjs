@@ -1,0 +1,2 @@
+import fs from 'node:fs';import {execFileSync} from 'node:child_process';
+const files=['index.html','styles.css','app.mjs','model.mjs','sw.js','icon.svg','manifest.webmanifest','vercel.json'];for(const f of ['app.mjs','model.mjs','sw.js'])execFileSync(process.execPath,['--check',f]);fs.mkdirSync('dist',{recursive:true});for(const f of files)fs.copyFileSync(f,'dist/'+f);console.log('Built '+files.length+' assets.');

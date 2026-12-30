@@ -1,0 +1,162 @@
+{
+  "project": "ClientHandoff",
+  "version": "1.0.0",
+  "verification": {
+    "unit": 18,
+    "staticBuild": "pass",
+    "browser": 20,
+    "browserVersion": "Chromium 158.0.8127.0",
+    "offlineReloadAndWrite": "pass",
+    "preview": "actual desktop and mobile captures",
+    "publication": "pending",
+    "physicalDeviceInstallation": "not verified"
+  },
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 4010,
+      "sha256": "21c5d45f099a01cdc028f073c3e9e37768d459a386803d1f804f59443ae8a0f7",
+      "gitBlobSha1": "c5e0532521a37140fd9a57b61b73ee629a7de2b6"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4951,
+      "sha256": "ad25c9a3c8ccd3dd395b4c6a113e7c5a517b842051cc775c91f9b757318f6559",
+      "gitBlobSha1": "67220e7da255a5a2c9f30da14bdb2660e00ff3bb"
+    },
+    {
+      "path": "app.mjs",
+      "bytes": 4887,
+      "sha256": "03ab9e0a0af739ad7cc72da9a30b005c79cbe0e28a4beb654d6ea92a80193185",
+      "gitBlobSha1": "4bacac35c0341052b8d8d4214b65a4bb7d32248d"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 4866,
+      "sha256": "71e36024382185b39615733d070e5a9ef38b34c299617ff34b27844ce7cb52f3",
+      "gitBlobSha1": "1552e950248fe8ae64bed82e8238b8b203ae2461"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 517,
+      "sha256": "21a1f597da8a60e643936f1915ead8532f112ec23c78bcda6217cf899e905489",
+      "gitBlobSha1": "ca838d5b95bff3f52ccc42cba9f297c869bdb402"
+    },
+    {
+      "path": "icon.svg",
+      "bytes": 339,
+      "sha256": "9563dfa1a8d10651bbd54241d5f094342a2d6ab699c7990b9a2ba8f9f71a44c8",
+      "gitBlobSha1": "84229e021392bbf3233e317f9b0b0efe1b43ba8b"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 220,
+      "sha256": "4defadb21dcef2efb9647f905c2423b4efb6755957fc8c55541fb81157079955",
+      "gitBlobSha1": "1151451ed18e439d246683c5b2d325faa3dcafd8"
+    },
+    {
+      "path": "vercel.json",
+      "bytes": 597,
+      "sha256": "02f1755655e054dda74e97ae8932dee7fd9747f9eedb8dd83d420755fb829bd5",
+      "gitBlobSha1": "ca882050370352b5be30d49983e65bf3b59277c4"
+    },
+    {
+      "path": "package.json",
+      "bytes": 263,
+      "sha256": "23917f92cec2ea85db05cf44ebbf8c463fcadffc32b7b9eabb79a7bc36a3dfa5",
+      "gitBlobSha1": "4a63f73d5218940dd8b6e8948d16a3695f53033a"
+    },
+    {
+      "path": "build.mjs",
+      "bytes": 419,
+      "sha256": "6b7edc2812c962b9ab330fef5cdb228e208821a971550344cae9dcc477f3bf5c",
+      "gitBlobSha1": "0901b3f6cfd12990a8a7b15682ad695ebafcc1e0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5119,
+      "sha256": "79259c0d1704f1f232e20591d88c9c154669c7b92f2ece82bffb89affaf44c5c",
+      "gitBlobSha1": "07eb12517ceadfdd5f9cdc48ef16e76650dcf354"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 39,
+      "sha256": "5cf4c512a9e4d0bba38c5b02998e304b703e070ffb2d02aaeb8e00a1d5c4b888",
+      "gitBlobSha1": "f31f7964afb9e24c5964b285534434138a069245"
+    },
+    {
+      "path": "tests/model.test.mjs",
+      "bytes": 2336,
+      "sha256": "9244c679741ca9de856debd762adc2a3bfaa7e2e204f3a7fecc6773b7785316b",
+      "gitBlobSha1": "bfd7dae728b07268a3dc4c87aa0791144bb8725b"
+    },
+    {
+      "path": "tests/browser.py",
+      "bytes": 5396,
+      "sha256": "17a323eb10c3a7d117cdf23eb1999653ae97a13094f2ac48f94fae3e471a57d7",
+      "gitBlobSha1": "e006c78c8f7522de8389556bf196212f2538f3b8"
+    },
+    {
+      "path": "docs/preview-desktop.png",
+      "bytes": 129425,
+      "sha256": "a1ef3625ba3a23e2e7c6c2de80922074bf47008452ba711dfdf11088e49351fa",
+      "gitBlobSha1": "fe808ac281dac458e7dc15097831eb9be7f24d58"
+    },
+    {
+      "path": "docs/preview-mobile.png",
+      "bytes": 50968,
+      "sha256": "59c6a79e4bbf5b218e17799e41716562e809d1b3ebacabd45d470d87436505ba",
+      "gitBlobSha1": "7b99f99e372b50e02f1a4bab541f9648e759d32f"
+    }
+  ],
+  "buildAssets": [
+    {
+      "path": "dist/index.html",
+      "bytes": 4010,
+      "sha256": "21c5d45f099a01cdc028f073c3e9e37768d459a386803d1f804f59443ae8a0f7",
+      "gitBlobSha1": "c5e0532521a37140fd9a57b61b73ee629a7de2b6"
+    },
+    {
+      "path": "dist/styles.css",
+      "bytes": 4951,
+      "sha256": "ad25c9a3c8ccd3dd395b4c6a113e7c5a517b842051cc775c91f9b757318f6559",
+      "gitBlobSha1": "67220e7da255a5a2c9f30da14bdb2660e00ff3bb"
+    },
+    {
+      "path": "dist/app.mjs",
+      "bytes": 4887,
+      "sha256": "03ab9e0a0af739ad7cc72da9a30b005c79cbe0e28a4beb654d6ea92a80193185",
+      "gitBlobSha1": "4bacac35c0341052b8d8d4214b65a4bb7d32248d"
+    },
+    {
+      "path": "dist/model.mjs",
+      "bytes": 4866,
+      "sha256": "71e36024382185b39615733d070e5a9ef38b34c299617ff34b27844ce7cb52f3",
+      "gitBlobSha1": "1552e950248fe8ae64bed82e8238b8b203ae2461"
+    },
+    {
+      "path": "dist/sw.js",
+      "bytes": 517,
+      "sha256": "21a1f597da8a60e643936f1915ead8532f112ec23c78bcda6217cf899e905489",
+      "gitBlobSha1": "ca838d5b95bff3f52ccc42cba9f297c869bdb402"
+    },
+    {
+      "path": "dist/icon.svg",
+      "bytes": 339,
+      "sha256": "9563dfa1a8d10651bbd54241d5f094342a2d6ab699c7990b9a2ba8f9f71a44c8",
+      "gitBlobSha1": "84229e021392bbf3233e317f9b0b0efe1b43ba8b"
+    },
+    {
+      "path": "dist/manifest.webmanifest",
+      "bytes": 220,
+      "sha256": "4defadb21dcef2efb9647f905c2423b4efb6755957fc8c55541fb81157079955",
+      "gitBlobSha1": "1151451ed18e439d246683c5b2d325faa3dcafd8"
+    },
+    {
+      "path": "dist/vercel.json",
+      "bytes": 597,
+      "sha256": "02f1755655e054dda74e97ae8932dee7fd9747f9eedb8dd83d420755fb829bd5",
+      "gitBlobSha1": "ca882050370352b5be30d49983e65bf3b59277c4"
+    }
+  ]
+}

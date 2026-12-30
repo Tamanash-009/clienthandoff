@@ -1,0 +1,2 @@
+const CACHE='clienthandoff-shell-v1',FILES=['./','index.html','styles.css','app.mjs','model.mjs','manifest.webmanifest','icon.svg'].map(p=>new URL(p,self.registration.scope).href);
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||!FILES.includes(e.request.url))return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});
