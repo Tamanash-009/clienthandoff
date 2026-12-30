@@ -4,7 +4,7 @@
 
 ClientHandoff is a local-first handover desk for web-development projects. It combines release inventory, role-based access/setup placeholders, manual acceptance checks, open issues and support boundaries into an explicit deliverable.
 
-**Live demo:** pending publication after GitHub's repository-creation cooldown. Run the tested production build locally using the commands below.
+**Live demo:** [ClientHandoff](https://clienthandoff.vercel.app/). Run the tested production build locally using the commands below.
 
 ## Purpose and audience
 
